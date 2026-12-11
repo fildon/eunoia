@@ -21,7 +21,8 @@ URL.
   new one. "Today" is your device's local date, wherever you are — entries
   are plain calendar dates, like a paper diary.
 - **History**: a chronological list of past entries, color-coded by mood. Tap
-  an entry to edit it.
+  an entry to edit it, or pick any past date at the top to fill in a day you
+  missed.
 - **Trends**: for the last 30/90 days, year, or all time:
   - a few plain sentences on what stands out (only differences unlikely to
     be chance are mentioned)
