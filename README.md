@@ -33,6 +33,8 @@ URL.
     Tags with fewer than 5 days with or without them aren't scored.
   - the mix of moods per week, month or quarter
 - **Sign out**: top-right of the nav bar.
+- **Install on Android**: open the site in Firefox, then ⋮ → Install. It opens
+  in its own window, like an app.
 
 Data is private to your account — stored in Supabase with row-level security
 so only you can ever read or write your own entries.
@@ -57,6 +59,8 @@ app/
   history/[date]/page.tsx Edit (or add) the entry for a past date
   trends/page.tsx        Charts
   icon.svg               Favicon
+  manifest.ts            Web app manifest, so the site can be installed
+                         (its PNG icons are in public/, drawn from icon.svg)
 components/               UI components (form, nav, history list, page frame)
   trends/                 Trends page: insight sentences and the SVG charts
 lib/
